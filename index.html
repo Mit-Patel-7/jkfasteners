@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JK Forging And Fastener — Precision crafted forging and fastener solutions for the lift, construction, mechanical and automotive industries." />
+  <meta property="og:title" content="JK Forging & Fastener — Precision Crafted Solutions">
+  <meta property="og:description" content="High-quality forging and fastener products for the lift, construction, mechanical and automotive industries.">
+  <meta property="og:image" content="https://jkfasteners.in/og-image.jpg">
+  <meta property="og:url" content="https://jkfasteners.in">
+  <meta property="og:type" content="website">
+
+  <title>JK Forging &amp; Fastener — Precision Crafted Solutions</title>
+
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Apply saved theme before first paint to avoid a flash. -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jk-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (_) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="loader" class="loader">
+    <div class="loader__inner">
+      <div class="loader__logo">
+        <span class="loader__logo-mark">JK</span>
+        <span class="loader__logo-text">FORGING &amp; FASTENER</span>
+      </div>
+      <div class="loader__bar">
+        <div class="loader__bar-fill" id="loaderBarFill"></div>
+      </div>
+      <div class="loader__status" id="loaderStatus">Initializing forge…</div>
+      <div class="loader__percent" id="loaderPercent">0%</div>
+    </div>
+  </div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__brand">
+      <span class="nav__brand-mark">JK</span>
+      <span class="nav__brand-text">Forging &amp; Fastener</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#hero" class="nav__link is-active" data-target="hero">Home</a>
+      <a href="#about" class="nav__link" data-target="about">About</a>
+      <a href="#products" class="nav__link" data-target="products">Products</a>
+      <a href="#timeline" class="nav__link" data-target="timeline">Journey</a>
+      <a href="#contact" class="nav__link" data-target="contact">Contact</a>
+    </nav>
+    <button class="nav__theme" id="themeToggle" type="button" aria-label="Toggle dark / light mode" title="Toggle dark / light mode">
+      <svg class="nav__theme-icon nav__theme-icon--sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+      </svg>
+      <svg class="nav__theme-icon nav__theme-icon--moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z"/>
+      </svg>
+    </button>
+    <button class="nav__cta" data-scroll-to="contact">Get Quote</button>
+    <button class="nav__menu" id="navMenu" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="hero section">
+    <canvas id="heroCanvas" class="hero__canvas"></canvas>
+
+    <!-- HUD-style framing: subtle background grid + corner markers + side rails -->
+    <div class="hero__grid-bg" aria-hidden="true"></div>
+    <div class="hero__vignette" aria-hidden="true"></div>
+
+    <div class="hero__corner hero__corner--tl" aria-hidden="true">
+      <span></span><span></span>
+    </div>
+    <div class="hero__corner hero__corner--tr" aria-hidden="true">
+      <span></span><span></span>
+    </div>
+    <div class="hero__corner hero__corner--bl" aria-hidden="true">
+      <span></span><span></span>
+    </div>
+    <div class="hero__corner hero__corner--br" aria-hidden="true">
+      <span></span><span></span>
+    </div>
+
+    <aside class="hero__rail" aria-hidden="true">
+      <span class="hero__rail-label">01 / HERO</span>
+      <span class="hero__rail-line"></span>
+      <span class="hero__rail-meta">FORGE · INDIA</span>
+    </aside>
+
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="hero__eyebrow-dot"></span>
+        Established 2017 · Ahmedabad, Gujarat
+      </div>
+
+      <h1 class="hero__title">
+        <span class="hero__line">Precision</span>
+        <span class="hero__line hero__line--accent">Forged</span>
+        <span class="hero__line">Solutions</span>
+      </h1>
+
+      <div class="hero__divider" aria-hidden="true"></div>
+
+      <p class="hero__subtitle">
+        High-quality forging and fastener products engineered for the lift,
+        construction, mechanical and automotive industries — built to spec
+        and delivered on time, every time.
+      </p>
+
+      <div class="hero__actions">
+        <button class="btn btn--primary" data-scroll-to="products">
+          Explore Products
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </button>
+        <button class="btn btn--ghost" data-scroll-to="about">
+          <span class="btn__play">
+            <svg viewBox="0 0 24 24" width="10" height="10" fill="currentColor">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </span>
+          Our Story
+        </button>
+      </div>
+
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <div class="hero__stat-num"><span data-count="9">0</span></div>
+          <div class="hero__stat-label">Years of<br/>Excellence</div>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-num"><span data-count="16">0</span></div>
+          <div class="hero__stat-label">Product<br/>Categories</div>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-num"><span data-count="100" data-suffix="+">0</span></div>
+          <div class="hero__stat-label">Industries<br/>Served</div>
+        </div>
+      </div>
+
+      <div class="hero__tags">
+        <span class="hero__tag">Lift</span>
+        <span class="hero__tag">Construction</span>
+        <span class="hero__tag">Mechanical</span>
+        <span class="hero__tag">Automotive</span>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" data-scroll-to="about" aria-label="Scroll to next section">
+      <span class="hero__scroll-label">Scroll</span>
+      <span class="hero__scroll-arrow">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </span>
+    </a>
+
+    <div class="hero__hint">
+      <span>Drag · Scroll · Explore</span>
+      <div class="hero__hint-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="about section">
+    <div class="about__bg">
+      <canvas id="aboutCanvas" class="about__canvas"></canvas>
+    </div>
+
+    <div class="container about__inner">
+      <div class="section-head">
+        <span class="section-head__eyebrow">01 — About</span>
+        <h2 class="section-head__title">
+          Forging the future of <em>industrial fasteners</em>
+        </h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__copy">
+          <p class="about__lead reveal-text">
+            Established in 2017 with a strong vision to deliver quality forging
+            and fastener products to local industries, JK Forging &amp;
+            Fastener has grown into a trusted manufacturing partner across
+            multiple sectors.
+          </p>
+          <p class="reveal-text">
+            From a small unit producing essentials, we have expanded into
+            advanced production lines for construction, mechanical and
+            automotive sectors — manufacturing anchor fasteners, bolts,
+            thimbles, clips and more with cutting-edge technology.
+          </p>
+          <p class="reveal-text">
+            Today we focus on enhancing quality standards and building lasting
+            client relationships across India, one precision component at a
+            time.
+          </p>
+        </div>
+
+        <div class="about__features">
+          <div class="feature reveal-card">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L4 6v6c0 5 3.5 9.5 8 10 4.5-.5 8-5 8-10V6l-8-4z"/>
+              </svg>
+            </div>
+            <h3>ISO Quality</h3>
+            <p>Strict QA at every stage — raw material to packaging.</p>
+          </div>
+          <div class="feature reveal-card">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 12l3-3 3 3 6-6 6 6"/>
+                <path d="M3 18h18"/>
+              </svg>
+            </div>
+            <h3>Scalable Output</h3>
+            <p>Advanced production lines built for volume and consistency.</p>
+          </div>
+          <div class="feature reveal-card">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <h3>On-Time Delivery</h3>
+            <p>Streamlined logistics that respect your project deadlines.</p>
+          </div>
+          <div class="feature reveal-card">
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 7h10"/>
+                <path d="M16 17h4"/>
+                <path d="M4 17h6"/>
+                <path d="M18 7h2"/>
+                <circle cx="15" cy="7" r="2"/>
+                <circle cx="13" cy="17" r="2"/>
+              </svg>
+            </div>
+            <h3>Custom Solutions</h3>
+            <p>Tailored specs and dimensions to match every project's exact requirements.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCTS ===================== -->
+  <section id="products" class="products section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__eyebrow">02 — Products</span>
+        <h2 class="section-head__title">
+          Precision components, <em>engineered to last</em>
+        </h2>
+        <p class="section-head__sub">
+          Click any product to launch the interactive 360° viewer.
+        </p>
+      </div>
+
+      <div class="products__grid" id="productsGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TIMELINE / JOURNEY ===================== -->
+  <section id="timeline" class="timeline section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__eyebrow">03 — Journey</span>
+        <h2 class="section-head__title">From <em>vision</em> to <em>scale</em></h2>
+      </div>
+
+      <div class="timeline__rail">
+        <div class="timeline__progress" id="timelineProgress"></div>
+
+        <article class="timeline__item" data-year="2017">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <div class="timeline__year">2017</div>
+            <h3>Foundation</h3>
+            <p>Started as a small unit with a strong vision to deliver quality forging and fastener products to local industries.</p>
+          </div>
+        </article>
+
+        <article class="timeline__item" data-year="2018">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <div class="timeline__year">2018</div>
+            <h3>Machinery Upgrade</h3>
+            <p>Upgraded machinery to manufacture anchor fasteners, bolts, thimbles and clips at industrial scale.</p>
+          </div>
+        </article>
+
+        <article class="timeline__item" data-year="2020">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <div class="timeline__year">2020</div>
+            <h3>Sector Expansion</h3>
+            <p>Expanded operations with advanced production lines for construction, mechanical, and automotive sectors.</p>
+          </div>
+        </article>
+
+        <article class="timeline__item" data-year="2023">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <div class="timeline__year">2023</div>
+            <h3>Quality Standards</h3>
+            <p>Focused on enhancing quality standards and building lasting client relationships across India.</p>
+          </div>
+        </article>
+
+        <article class="timeline__item" data-year="2026">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <div class="timeline__year">2026</div>
+            <h3>In-House R&amp;D</h3>
+            <p>Built dedicated design and engineering capability to deliver custom forging and fastener solutions tailored to client specs.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="contact section">
+    <div class="container contact__inner">
+      <div class="section-head">
+        <span class="section-head__eyebrow">04 — Contact</span>
+        <h2 class="section-head__title">Let's <em>build</em> together</h2>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__left">
+          <div class="contact__info">
+            <div class="contact__row">
+              <div class="contact__label">Address</div>
+              <div class="contact__value">
+                A/11, Zaveri Estate,<br/>
+                Nr Shubh Estate, Kathwada Singarva Road,<br/>
+                Ahmedabad 382430, Gujarat, India
+              </div>
+            </div>
+            <div class="contact__row">
+              <div class="contact__label">Phone</div>
+              <div class="contact__value">
+                <a href="tel:+919067407030">+91 90674 07030</a><br/>
+                <a href="tel:+918200607128">+91 82006 07128</a>
+              </div>
+            </div>
+            <div class="contact__row">
+              <div class="contact__label">Email</div>
+              <div class="contact__value">
+                <a href="mailto:jkforging01@gmail.com">jkforging01@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact__row">
+              <div class="contact__label">Hours</div>
+              <div class="contact__value">
+                Mon — Sun · 09:00 to 19:00 IST<br/>
+                <span class="contact__value-note">Closed on Tuesday</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__map" id="contactMap">
+            <iframe
+              class="contact__map-iframe"
+              src="https://maps.google.com/maps?q=Zaveri%20Estate%20Kathwada%20Singarva%20Road%20Ahmedabad&t=m&z=16&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="JK Forging &amp; Fastener — Zaveri Estate, Ahmedabad"
+              allowfullscreen
+            ></iframe>
+
+            <div class="contact__map-overlay" aria-hidden="true"></div>
+
+            <a class="contact__map-cta"
+               href="https://www.google.com/maps/search/?api=1&query=Zaveri+Estate+Kathwada+Singarva+Road+Ahmedabad"
+               target="_blank"
+               rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 3h7v7"/>
+                <path d="M10 14L21 3"/>
+                <path d="M21 14v7H3V3h7"/>
+              </svg>
+              Open in Maps
+            </a>
+
+            <div class="contact__map-label">
+              <span class="contact__map-label-dot"></span>
+              <div>
+                <strong>JK Forging &amp; Fastener</strong>
+                <span>A/11, Zaveri Estate · Ahmedabad</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inquiry form (submits via FormSubmit.co AJAX endpoint) -->
+        <form id="contactForm" class="contact__form" novalidate>
+          <header class="contact__form-head">
+            <span class="contact__form-eyebrow">Send a message</span>
+            <h3 class="contact__form-title">Tell us about your project</h3>
+            <p class="contact__form-sub">Fill in your details and we'll respond within one business day.</p>
+          </header>
+
+          <!-- FormSubmit configuration (no captcha, simple table template) -->
+          <input type="hidden" name="_captcha"  value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_subject"  value="New enquiry from JK website">
+          <!-- Honeypot field — hidden from real users, blocks bots that auto-fill it -->
+          <input type="text" name="_honey" class="contact__form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="contact__form-grid">
+            <div class="contact__form-field">
+              <label for="cf-name">Your Name</label>
+              <input type="text" name="name" id="cf-name" required autocomplete="name">
+            </div>
+
+            <div class="contact__form-field">
+              <label for="cf-email">Your Email</label>
+              <input type="email" name="email" id="cf-email" required autocomplete="email">
+            </div>
+
+            <div class="contact__form-field contact__form-field--full">
+              <label for="cf-subject">Subject</label>
+              <input type="text" name="subject" id="cf-subject" required>
+            </div>
+
+            <div class="contact__form-field contact__form-field--full">
+              <label for="cf-message">Message</label>
+              <textarea name="message" id="cf-message" rows="6" required></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary contact__form-submit">
+            <span class="contact__form-submit-label">Send Message</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__brand-mark">JK</span>
+        <div>
+          <strong>Forging &amp; Fastener</strong>
+          <span>Precision crafted solutions</span>
+        </div>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li>Anchor Fastener</li>
+            <li>Guide Clip</li>
+            <li>Gun Type Thimble</li>
+            <li>OTIS Type Thimble</li>
+            <li>Pan Thimble</li>
+            <li>RAV Bolt</li>
+            <li>Rope Clip</li>
+            <li>T-Bolt</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#timeline">Journey</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>+91 90674 07030</li>
+            <li>jkforging01@gmail.com</li>
+            <li>Ahmedabad, Gujarat</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span><span id="currentYear"></span> JK Forging &amp; Fastener. All rights reserved.</span>
+      <span>Developed by Mit Patel</span>
+    </div>
+  </footer>
+
+  <!-- ===================== PRODUCT MODAL ===================== -->
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+
+    <div class="modal__panel">
+      <button class="modal__close" data-modal-close aria-label="Close">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+
+      <div class="modal__viewer">
+        <canvas id="modalCanvas" class="modal__canvas"></canvas>
+
+        <div class="modal__viewer-overlay">
+          <div class="modal__viewer-hint">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12a9 9 0 11-3-6.7"/>
+              <path d="M21 4v5h-5"/>
+            </svg>
+            Drag to rotate · Scroll to zoom
+          </div>
+          <div class="modal__viewer-actions">
+            <button class="icon-btn" id="modalAutoRotate" title="Toggle auto-rotate">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12a9 9 0 11-3-6.7"/>
+                <path d="M21 4v5h-5"/>
+              </svg>
+            </button>
+            <button class="icon-btn" id="modalReset" title="Reset view">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 12a9 9 0 1015 -7"/>
+                <path d="M18 5h-3V2"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal__info">
+        <span class="modal__category" id="modalCategory">Fastener</span>
+        <h2 class="modal__title" id="modalTitle">Product</h2>
+        <p class="modal__desc" id="modalDesc">Description.</p>
+
+        <div class="modal__specs" id="modalSpecs">
+          <!-- specs injected -->
+        </div>
+
+        <div class="modal__cta">
+          <a class="btn btn--primary" href="mailto:jkforging01@gmail.com?subject=Product%20Enquiry">
+            Enquire Now
+          </a>
+          <button class="btn btn--ghost" data-modal-close>Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SCRIPTS ===================== -->
+
+  <!-- Three.js via importmap (no build tools required) -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <!-- GSAP + ScrollTrigger via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- App entry (ES module) -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
